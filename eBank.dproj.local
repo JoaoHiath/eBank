@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/17 21:15:05.000.155,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/20 19:46:17.000.488,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/20 20:05:32.000.022,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Banco.pas</Transaction>
+    <Transaction>2025/11/20 20:05:32.000.022,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Banco.dfm</Transaction>
+    <Transaction>2025/11/20 20:05:57.000.650,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\eBank.dproj</Transaction>
+    <Transaction>2025/11/20 20:06:26.000.971,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Banco.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Main.pas</Transaction>
+    <Transaction>2025/11/20 20:06:26.000.971,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Banco.dfm=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Main.dfm</Transaction>
+    <Transaction>2025/11/20 20:07:20.000.704,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit2.pas</Transaction>
+    <Transaction>2025/11/20 20:07:32.000.071,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Login.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit2.pas</Transaction>
+    <Transaction>2025/11/20 20:07:32.000.071,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Login.dfm=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit2.dfm</Transaction>
+    <Transaction>2025/11/20 20:08:35.000.459,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Access.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Login.pas</Transaction>
+    <Transaction>2025/11/20 20:08:35.000.459,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Access.dfm=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Login.dfm</Transaction>
+    <Transaction>2025/11/22 14:34:45.000.384,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/22 14:36:19.000.049,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.dfm=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\CadastroConta.dfm</Transaction>
+    <Transaction>2025/11/22 14:36:19.000.049,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\CadastroConta.pas</Transaction>
+    <Transaction>2025/11/22 16:55:51.000.439,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/22 17:04:19.000.680,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\TelaValor.pas</Transaction>
+    <Transaction>2025/11/22 17:04:19.000.680,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.dfm=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\TelaValor.dfm</Transaction>
+    <Transaction>2025/11/22 17:04:55.000.317,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/22 18:15:46.000.580,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\ContaBancaria.pas</Transaction>
+    <Transaction>2025/11/23 08:07:22.000.355,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/23 08:07:30.000.720,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/23 08:07:54.000.622,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Global.pas</Transaction>
+    <Transaction>2025/11/23 13:27:02.000.058,=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/23 13:40:17.000.839,C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\Unit1.pas=C:\Users\João Vitor\Documents\Embarcadero\Studio\Projects\Mini banco\ValidaTexto.pas</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="Access.pas"/>
+    <File Path="Access.dfm"/>
+    <File Path="CadastroConta.pas"/>
+    <File Path="CadastroConta.dfm"/>
+    <File Path="ContaBancaria.pas"/>
+    <File Path="Main.pas"/>
+    <File Path="Main.dfm"/>
+    <File Path="TelaValor.pas"/>
+    <File Path="TelaValor.dfm"/>
+    <File Path="Global.pas"/>
+    <File Path="ValidaTexto.pas"/>
+  </ProjectSortOrder>
+</BorlandProject>
